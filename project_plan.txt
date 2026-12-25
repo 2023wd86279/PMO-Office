@@ -1,0 +1,11 @@
+PMO PROJECT PLAN
+================
+
+Project Name: PMO Asset Management
+
+Phase 1: Inventory Collection
+Phase 2: Asset Verification
+Phase 3: Project Planning
+Phase 4: Status Reporting
+
+Project Status: In Progress
